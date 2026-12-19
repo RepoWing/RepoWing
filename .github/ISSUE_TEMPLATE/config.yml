@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security issue privately
+    url: https://repowing.com/contact/?topic=security
+    about: Send vulnerabilities directly to the RepoWing team.
+  - name: Setup guide
+    url: https://repowing.com/getting-started/
+    about: Pair your phone with a project and connect an agent.

@@ -1,8 +1,16 @@
 ﻿# RepoWing
 
-Control AI coding agents on your Windows PC from an Android phone. Start a task, answer approval requests, review a Git diff and commit the changes you choose.
+[RepoWing](https://repowing.com/) lets you supervise Claude, Codex and Cursor from Android while they run on your Windows PC. Start a task, answer supported approval requests and review a Git diff from your phone.
 
 [Download the beta](https://repowing.com/download/) · [Setup guide](https://repowing.com/getting-started/) · [Security model](https://repowing.com/security/) · [Release notes](https://repowing.com/changelog/)
+
+## Field guides
+
+| When you need to… | Start here |
+| --- | --- |
+| Decide whether to run a test | [What to check before tapping Allow once](guides/command-approvals.md) |
+| Review a patch on a small screen | [Catch a missing regression test and keep scratch files out of Git](guides/mobile-review.md) |
+| Choose between a terminal and a phone app | [RepoWing or SSH and tmux?](guides/terminal-or-phone.md) |
 
 ## Try a first task
 
@@ -29,6 +37,6 @@ Your repository stays on your PC. After pairing, your phone and PC encrypt sessi
 
 This is the public feedback repository for RepoWing. The application source is private.
 
-[Report a bug or request a feature](https://github.com/RepoWing/RepoWing/issues/new). Include your app versions, operating systems, steps to reproduce and what you expected. Remove private code, credentials, pairing codes and identifying details.
+[Report a bug or request a feature](https://github.com/RepoWing/RepoWing/issues/new/choose). Remove private code, credentials, pairing codes and identifying details.
 
 Please [report security issues privately](https://repowing.com/contact/?topic=security). Keep vulnerability details out of public issues.
